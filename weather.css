@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.container{
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+    border-radius: 5%;
+    background-color: rgb(104, 98, 96);
+    width: 400px;
+    opacity: 0.8;
+    box-shadow: 0 0 5px rgb(44, 39, 37) ;
+}
+.header h1{
+    color: rgb(255, 188, 3);
+    font-size: 2rem;
+
+}
+.header p{
+    color: #fff;
+    margin-bottom: 20px;
+}
+.input-container{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    align-items: center;
+}
+input{
+    border-radius: 10px;
+    width: 80%;
+    height: 20px;
+    border-style: none;
+    padding: 5px;
+    background-color:   rgb(44, 39, 37);
+    color: white;
+    border: 0px solid;
+    outline: none;
+}
+button{
+    border-radius: 10px;
+    padding: 5px;
+    outline: none;
+    background-color: rgb(255, 188, 3) ;
+    border: 0px solid;
+    color: #fff;
+    width: 15%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: #fff;
+    color:rgb(255, 188, 3) ;
+}
+.current-weather{
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(44, 39, 37) ;
+    align-items: center;
+    color: #fff;
+    margin-bottom: 15px;
+}
+.current-weather .icon img {
+    width: 80px;
+}
+h2{
+    color: rgb(255, 188, 3) ;
+}
+
+.weekly-weather{
+    display: flex;
+    padding: 5px;
+    justify-content: space-between;
+
+}
+.day{
+    border-radius: 10px;
+    background-color: rgb(44, 39, 37) ;
+    padding: 10px;
+    color: #fff;
+}
+.day .icon img {
+    width: 50px;
+}
+
+.weekday{
+    color:rgb(255, 188, 3) ;
+}
+
+
+body.clear{
+    background-image: url(img/plage.jpg);
+
+}
+body.default{
+    background-image: url(img/default.jpg);
+}
+body.rain{
+    background-image: url(img/rainy.jpg);
+}
+body.clouds{
+    background-image: url(img/cloudy.jpg);
+}
+body.snow{
+    background-image: url(img/snow.jpg);
+}
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 0.5s ease;
+    background-image: url(img/default.jpg);
+}
